@@ -1,0 +1,319 @@
+% !TEX program = xelatex
+% SCAU Graduate Thesis (Master) LaTeX Template
+% Visual baseline: 华农硕士论文模版.pdf
+
+% master=professional (专业硕士) / master=academic (学术硕士)
+\documentclass[UTF8,AutoFakeBold=1,AutoFakeSlant,zihao=-4,master=professional]{SCAU}
+
+% Demo-only packages (for figures / subfigures / long tables)
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{longtable}
+\usepackage{listings}
+
+% ==================== 封面信息（按需填写） ====================
+% 说明：为对齐 Word 模版的“空白下划线”观感，示例中部分字段留空。
+\renewcommand{\thesisTitle}{论文题目}
+\renewcommand{\yourDept}{某某学院}
+\renewcommand{\thesisTypeCN}{}
+\renewcommand{\fieldName}{}
+\renewcommand{\researchDirection}{}
+\renewcommand{\thesisNumber}{}
+\renewcommand{\thesisPlaceCN}{中国·广州}
+% Word 模版批注：上半年 3 月、下半年 9 月（以学院最终要求为准）
+\renewcommand{\thesisDateCN}{2025 年 3 月}
+\renewcommand{\SCAUOriginalityStatementText}{%
+\mbox{\hspace*{2\ccwd}本人郑重声明：所呈交的学位论文是本人在导师的指导下独立进行研}\\[-0.15em]
+\mbox{究所取得的研究成果。除了文中特别加以标注引用的内容外，本论文不包}\\[-0.15em]
+\mbox{含任何其他个人或集体已经发表或撰写的作品成果。对本文的研究做出重}\\[-0.15em]
+\mbox{要贡献的个人和集体，均已在文中以明确方式标明。本人完全意识到本声}\\[-0.15em]
+\mbox{明的法律结果由本人承担。}}
+\renewcommand{\SCAUCopyrightAuthorizationText}{%
+\mbox{\hspace*{2\ccwd}本学位论文作者完全了解学校有关保留、使用学位论文的规定，即：}\\[-0.15em]
+\mbox{研究生在校攻读学位期间论文工作的知识产权单位属华南农业大学。学校}\\[-0.15em]
+\mbox{有权保存并向国家有关部门或机构送交论文的复印件和电子版，允许学位}\\[-0.15em]
+\mbox{论文被查阅或在校园网上发布并供校内师生和与学校有共享协议的单位}\\[-0.15em]
+\mbox{浏览（除在保密期内的涉密论文外）；学校可以公布学位论文的全部或部}\\[-0.15em]
+\mbox{分内容，可以允许采用影印、缩印或其它复制手段保存、汇编学位论文。}\\[-0.15em]
+\mbox{本人电子文档的内容和纸质论文的内容相一致。}}
+\renewcommand{\SCAUSubmissionConsentText}{%
+\mbox{\hspace*{2\ccwd}本学位论文符合国家和华南农业大学关于研究生学位论文的相关规}\\[-0.15em]
+\mbox{定，达到学位授予要求，同意提交。}}
+
+\begin{document}
+
+% ==================== 封面 ====================
+\coverpage
+
+% ==================== 原创性声明页 ====================
+\begin{authorization}
+  % 本页由模板自动生成；签名与日期需打印后手签
+\end{authorization}
+
+% ==================== 前置部分（罗马数字页码） ====================
+\frontmatter
+
+% 中文摘要（ref-03）
+\begin{abstract}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\keywords{关键词1；关键词2；关键词3；关键词4；关键词5}
+\end{abstract}
+
+% 英文摘要（ref-04）
+\begin{abstractEN}{English Title}
+text text text text text text text text text text text text text text text text text text text text, text text text text text text text text text text text text text text text text text text text text. text text text text text text text text text text text text text text text text text text text text, text text text text text text text text text text text text text text text text text text text text.
+
+Second paragraph text text text text text text text text text text text text text text text text text text text text, text text text text text text text text text text text text text text text text text text text text. Text text text text text text text text text text text text text text text text text text text text, text text text text text text text text text text text text text text text text text text text text.
+
+\keywordsEN{keywords1; keywords2; keywords3; keywords4; keywords5}
+\end{abstractEN}
+
+% 英文缩略词（符号表）（ref-05，目录不显示该页）
+\begin{abbreviation}
+  % 示例（可删除）
+  % \abbrevitem{DNA}{deoxyribonucleic acid}{脱氧核糖核酸}
+  % 为空时给出若干空行，便于对齐 Word 模版的“占位表格”观感（ref-05）
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+  \abbrevitem{}{}{}
+\end{abbreviation}
+
+% 目录（ref-06）
+\contentpage
+
+% ==================== 正文（阿拉伯数字页码） ====================
+\section{绪论}
+
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。\footnote{脚注文本脚注文本脚注文本脚注文本脚注文本。}
+
+\begin{table}[htbp]
+  \centering
+  \caption{表名}
+  \label{tab:tab_1_1}
+  \begin{tabular}{ccccc}
+    \toprule
+    表题 1 & 表题 2 & 表题 3 & 表题 4 & 表题 5 \\
+    \midrule
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    文本 & XXXX & XXXX & XXXX & XXXX \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\tablesource[10.8cm]{注：如有需要可对表格进行注释说明，可省略。}
+\tablesource[10.8cm]{数据来源：如需对数据来源进行说明，请参照此格式，可省略。}
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\begin{equation}
+  \sin a - \sin b = 2\sin\left(\frac{a+b}{2}\right)\cos\left(\frac{a-b}{2}\right)
+\end{equation}
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.62\textwidth]{Fig/demo-curve-1.png}
+  \caption{图名}
+  \label{fig:fig_1_1}
+\end{figure}
+\figsource{图注：如有需要可用附注进行说明，可省略。}
+\figsource{图片来源：如有需要可用附注进行说明，可省略。}
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+% 跨页表（ref-10/ref-11）
+\begin{longtable}{ccccc}
+  \caption{表名}\label{tab:tab_1_2}\\
+  \toprule
+  编号 & 长 & 宽 & 高 & 检测结果 \\
+  \midrule
+  \endfirsthead
+  \caption*{续表 \thetable\ 表名}\\
+  \toprule
+  编号 & 长 & 宽 & 高 & 检测结果 \\
+  \midrule
+  \endhead
+  10001 & 104 & 98 & 103 & 合格 \\
+  10002 & 103 & 105 & 97 & 合格 \\
+  10003 & 101 & 97 & 94 & 不合格 \\
+  10004 & 106 & 101 & 106 & 不合格 \\
+  10005 & 98 & 99 & 104 & 合格 \\
+  10006 & 106 & 95 & 106 & 不合格 \\
+  10007 & 102 & 99 & 106 & 不合格 \\
+  10008 & 99 & 98 & 98 & 合格 \\
+  10009 & 101 & 97 & 94 & 不合格 \\
+  10010 & 106 & 101 & 106 & 不合格 \\
+  10011 & 98 & 99 & 104 & 合格 \\
+  10012 & 94 & 102 & 94 & 合格 \\
+  10013 & 106 & 95 & 106 & 不合格 \\
+  10014 & 102 & 99 & 106 & 不合格 \\
+  10015 & 99 & 98 & 98 & 合格 \\
+  10016 & 104 & 98 & 103 & 合格 \\
+  10017 & 103 & 105 & 97 & 合格 \\
+  10018 & 101 & 97 & 94 & 不合格 \\
+  10019 & 106 & 101 & 106 & 不合格 \\
+  10020 & 98 & 99 & 104 & 合格 \\
+  10021 & 106 & 95 & 106 & 不合格 \\
+  10022 & 102 & 99 & 106 & 不合格 \\
+  10023 & 99 & 98 & 98 & 合格 \\
+  10024 & 101 & 97 & 94 & 不合格 \\
+  10025 & 106 & 101 & 106 & 不合格 \\
+  10026 & 98 & 99 & 104 & 合格 \\
+  10027 & 94 & 102 & 94 & 合格 \\
+  10028 & 106 & 95 & 106 & 不合格 \\
+  10029 & 102 & 99 & 106 & 不合格 \\
+  10030 & 99 & 98 & 98 & 合格 \\
+  10031 & 104 & 98 & 103 & 合格 \\
+  10032 & 103 & 105 & 97 & 合格 \\
+  10033 & 101 & 97 & 94 & 不合格 \\
+  10034 & 106 & 101 & 106 & 不合格 \\
+  10035 & 98 & 99 & 104 & 合格 \\
+  10036 & 106 & 95 & 106 & 不合格 \\
+  10037 & 102 & 99 & 106 & 不合格 \\
+  10038 & 99 & 98 & 98 & 合格 \\
+  10039 & 101 & 97 & 94 & 不合格 \\
+  10040 & 106 & 101 & 106 & 不合格 \\
+  10041 & 98 & 99 & 104 & 合格 \\
+  10042 & 94 & 102 & 94 & 合格 \\
+  10043 & 106 & 95 & 106 & 不合格 \\
+  10044 & 102 & 99 & 106 & 不合格 \\
+  10045 & 99 & 98 & 98 & 合格 \\
+  10046 & 104 & 98 & 103 & 合格 \\
+  10047 & 103 & 105 & 97 & 合格 \\
+  10048 & 101 & 97 & 94 & 不合格 \\
+  10049 & 106 & 101 & 106 & 不合格 \\
+  10050 & 98 & 99 & 104 & 合格 \\
+  10051 & 106 & 95 & 106 & 不合格 \\
+  10052 & 102 & 99 & 106 & 不合格 \\
+  10053 & 99 & 98 & 98 & 合格 \\
+  10054 & 101 & 97 & 94 & 不合格 \\
+  10055 & 106 & 101 & 106 & 不合格 \\
+  10056 & 98 & 99 & 104 & 合格 \\
+  10057 & 94 & 102 & 94 & 合格 \\
+  10058 & 106 & 95 & 106 & 不合格 \\
+  10059 & 102 & 99 & 106 & 不合格 \\
+  10060 & 99 & 98 & 98 & 合格 \\
+  10061 & 104 & 98 & 103 & 合格 \\
+  10062 & 103 & 105 & 97 & 合格 \\
+  10063 & 101 & 97 & 94 & 不合格 \\
+  10064 & 106 & 101 & 106 & 不合格 \\
+  10065 & 98 & 99 & 104 & 合格 \\
+  10066 & 106 & 95 & 106 & 不合格 \\
+  10067 & 102 & 99 & 106 & 不合格 \\
+  10068 & 99 & 98 & 98 & 合格 \\
+  10069 & 101 & 97 & 94 & 不合格 \\
+  10070 & 106 & 101 & 106 & 不合格 \\
+  \bottomrule
+\end{longtable}
+
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.55\textwidth]{Fig/demo-curve-2.png}
+  \caption{图名}
+  \label{fig:fig_1_2}
+\end{figure}
+
+\section{标题}
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\section{标题}
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\section{标题}
+\subsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\subsubsection{标题}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+\section{结论}
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本，文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本文本。
+
+% ==================== 参考文献（ref-16/ref-17） ====================
+\begin{references}
+  \nocite{*}
+  \bibliography{references}
+\end{references}
+
+% ==================== 附录（ref-18/ref-19） ====================
+\appendix
+
+\appendixsection{攻读硕士学位期间的研究成果、参研项目和获奖情况}
+\noindent 一、研究成果
+\begin{enumerate}
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。“第一作者”。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+\end{enumerate}
+
+\noindent 二、参研项目
+\begin{enumerate}
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+\end{enumerate}
+
+\noindent 三、获奖情况
+\begin{enumerate}
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+  \item 正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字正文文字。
+\end{enumerate}
+
+\appendixsection{}
+
+\end{document}
